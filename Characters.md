@@ -2,15 +2,25 @@
 
 # NPC
 
-## Sample NPC
+## Faction NPCs
 
 ### **Stalker Svignee (Thomasian Sanctified Stalker)**
 - **Role:** Faction vendor and advisor or final boss
 - **Personality:** Fanatic love to his religion and is a cold and calculated assassin
 - **Motivation:** To win the war and prove victorious against the rival faction of Ahmed
 - **Quest Hook:**  
-  - "Darkness Befalls the Land" - Stalker Svignee makes contact when the player first enters
+  - "Darkness Befalls the Land" - Stalker Svignee makes contact when the player first enters the state of Yrmania and makes a small name for themselves.
 - **Backstory:**
-  - Sir Robert de Warenne was born into a noble family in Kent, England, descended from the Norman conquerors who fought alongside William the Conqueror. Raised on tales of chivalry, duty, and devotion to God, he grew up believing that knights were the righteous protectors of the weak and the defenders of Christendom. His father, Lord Geoffrey de Warenne, served under King Henry II and instilled in him a strong sense of loyalty to the crown.
+  - Stalker Svignee oversees the operations and presence of the Thomasian faith in the region. Before he was indoctrinated into the faith and assumed the role that he plays now, he used to be a criminal that terrorized the streets of the neighboring state of Kent. Not much else is known nor are many records kept of Svignee's past, but it is said that his violent urges and homicidal tendencies still shine through while carrying out his numerous ploys and missions in service of the faith.
+
+### **Stalker Svignee (Thomasian Sanctified Stalker)**
+- **Role:** Faction vendor and advisor or final boss
+- **Personality:** Fanatic love to his religion and is a cold and calculated assassin
+- **Motivation:** To win the war and prove victorious against the rival faction of Ahmed
+- **Quest Hook:**  
+  - "Darkness Befalls the Land" - Stalker Svignee makes contact when the player first enters the state of Yrmania and makes a small name for themselves.
+- **Backstory:**
+  - Stalker Svignee oversees the operations and presence of the Thomasian faith in the region. Before he was indoctrinated into the faith and assumed the role that he plays now, he used to be a criminal that terrorized the streets of the neighboring state of Kent. Not much else is known nor are many records kept of Svignee's past, but it is said that his violent urges and homicidal tendencies still shine through while carrying out his numerous ploys and missions in service of the faith.
+
 
 # Other character
