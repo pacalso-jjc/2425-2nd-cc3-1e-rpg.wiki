@@ -1,6 +1,6 @@
 ```mermaid
 ---
-title: Animal example
+title: Spearman
 ---
 classDiagram
     note "From Duck till Zebra"
