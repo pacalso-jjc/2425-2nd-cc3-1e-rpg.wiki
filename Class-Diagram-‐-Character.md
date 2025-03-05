@@ -7,7 +7,7 @@ classDiagram
     Character <|-- NPC
     Character <|-- Player
     Character <|-- Other Characters
-    Character -- Inventory
+    Character o-- Inventory
     Character : +String name
     Character : +String gender
     Character : +isPlayer()
