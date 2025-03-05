@@ -1,0 +1,5 @@
+# Player
+
+# NPC
+
+# Other character
