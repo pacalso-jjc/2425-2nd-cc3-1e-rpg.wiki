@@ -26,7 +26,6 @@ classDiagram
     Character : +dealDamage(character,amount)
     Character : +takeDamage(amount)
     Character : +isAlive()
-    Character : +move()
 
     
 ```
