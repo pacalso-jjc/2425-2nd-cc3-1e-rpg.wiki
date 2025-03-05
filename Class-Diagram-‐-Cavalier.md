@@ -1,3 +1,4 @@
+```mermaid
 ---
 title: Cavalier
 ---
@@ -7,3 +8,4 @@ classDiagram
         -
         +charge()
     }
+```
