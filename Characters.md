@@ -16,7 +16,7 @@
 ### **Princess Diane Yvette (Heir to the State)**
 - **Role:** Faction vendor and advisor (FOR GAMEPLAY PURPOSES, SHE CANNOT BE KILLED)
 - **Personality:** Proves kind with the best interests of the state and its people in mind but also utilitarian and somewhat cruel
-- **Motivation:** To drive out the two factions of Ahmed and Thomasia pushing the Yrmania to become an independent state
+- **Motivation:** To drive out the two factions of Ahmed and Thomasia pushing Yrmania to become an independent state
 - **Quest Hook:**  
   - "Darkness Befalls the Land" - Stalker Svignee makes contact when the player first enters the state of Yrmania and makes a small name for themselves.
 - **Backstory:**
