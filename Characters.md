@@ -4,9 +4,9 @@
 
 ## Sample NPC
 
-### **Sir Robert of Kent (Loyal Knight)**
-- **Role:** Player’s second-in-command  
-- **Personality:** Brave, honorable, but sometimes too rigid in his loyalty to the Crusader cause  
+### **Stalker Svignee (Thomasian Sanctified Stalker)**
+- **Role:** Faction vendor and advisor or final boss
+- **Personality:** Fanatic love to his religion and has 
 - **Motivation:** To prove his worth to King Richard and return home as a hero  
 - **Quest Hook:**  
   - "The Code of Chivalry" – Robert struggles with the brutal reality of war and needs the player’s guidance on whether to show mercy or execute prisoners.  
