@@ -3,10 +3,8 @@
 title: Inventory Class
 ---
 classDiagram
-class Inventory{
-    +pogi si rey
-    +pogi si rey
-    +pogi si rey
-    +pogi si rey
+    class Inventory Class
+    Vehicle <|-- Car
+
 }
 ```
