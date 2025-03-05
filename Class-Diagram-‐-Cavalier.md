@@ -3,7 +3,7 @@
 title: Cavalier
 ---
 classDiagram
-    Classification <|-- Cavalier
+    Classification --> Cavalier
     class Cavalier {
         -
         +charge()
