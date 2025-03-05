@@ -2,9 +2,15 @@
 ---
 title: Inventory Class
 ---
-classInventory Class
-    class Animal["Animal with a label"]
-    class Car["Car with *! symbols"]
-    Animal --> Car
+classDiagram
+    class Inventory Class{
+        - int itemID
+        - string itemName
+        - int quantity
+        - float price
+        + addItem(int quantity)
+        + removeItem(int quantity)
+        + getStockLevel(): int
 }
 ```
+
