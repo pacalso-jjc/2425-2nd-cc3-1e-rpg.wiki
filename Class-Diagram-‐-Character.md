@@ -4,14 +4,14 @@ title: Character
 ---
 classDiagram
     note "Characters from NPC to Player"
-    Animal <|-- Duck
+    Character <|-- NPC
     note for Duck "can fly\ncan swim\ncan dive\ncan help in debugging"
-    Animal <|-- Fish
-    Animal <|-- Zebra
-    Animal : +int number
-    Animal : +String gender
-    Animal: +isMammal()
-    Animal: +mate()
+    Character <|-- Player
+    Character <|-- Other Characters
+    Character : +String name
+    Character : +String gender
+    Character : +isMammal()
+    Character : +mate()
     class Duck{
         +String beakColor
         +swim()
