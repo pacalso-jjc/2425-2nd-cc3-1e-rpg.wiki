@@ -10,7 +10,7 @@ classDiagram
     Character -- Inventory
     Character : +String name
     Character : +String gender
-    Character : +isMammal()
-    Character : +mate()
+    Character : +isPlayer()
+    Character : +()
     
 ```
