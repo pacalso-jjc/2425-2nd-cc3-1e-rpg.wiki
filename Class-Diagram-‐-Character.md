@@ -3,7 +3,7 @@
 title: Character
 ---
 classDiagram
-    note "From Duck till Zebra"
+    note "Characters from NPC to Player"
     Animal <|-- Duck
     note for Duck "can fly\ncan swim\ncan dive\ncan help in debugging"
     Animal <|-- Fish
