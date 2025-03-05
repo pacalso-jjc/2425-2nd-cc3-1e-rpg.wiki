@@ -4,9 +4,9 @@ title: Inventory Class
 ---
 classDiagram
 class Inventory{
-    +test
-    +test
-    +test
-    +test
+    +pogi si rey
+    +pogi si rey
+    +pogi si rey
+    +pogi si rey
 }
 ```
