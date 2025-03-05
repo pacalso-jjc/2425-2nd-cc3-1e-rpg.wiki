@@ -8,7 +8,7 @@ classDiagram
     note for Duck "can fly\ncan swim\ncan dive\ncan help in debugging"
     Animal <|-- Fish
     Animal <|-- Zebra
-    Animal : +int number
+    Animal : +int age
     Animal : +String gender
     Animal: +isMammal()
     Animal: +mate()
