@@ -6,4 +6,5 @@ Welcome to the 2425-2nd-cc3-1e-rpg wiki!
 * Programming language - Java
 * UI - CLI, Swing(future)
 * Test PR
+* Test PR 2
 
