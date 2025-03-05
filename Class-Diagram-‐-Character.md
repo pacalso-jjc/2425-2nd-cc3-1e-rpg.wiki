@@ -4,7 +4,7 @@ title: Character
 ---
 classDiagram
     note "Characters from NPC to Player"
-    Character <|-- NPC
+    Character <|-- NPC o-- Inventory
     Character <|-- Player
     Character <|-- Other Characters
     Character o-- Inventory
