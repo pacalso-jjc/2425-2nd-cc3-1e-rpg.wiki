@@ -10,7 +10,6 @@ classDiagram
         - float price
         + addItem(int quantity)
         + removeItem(int quantity)
-        + getStockLevel(): int
 }
 ```
 
