@@ -1,6 +1,6 @@
 ```mermaid
 ---
-title: Character
+title: Class Diagram of Characters
 ---
 classDiagram
     note "Characters from NPC to Player"
