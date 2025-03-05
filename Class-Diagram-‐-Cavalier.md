@@ -7,5 +7,6 @@ classDiagram
     class Cavalier {
         -int initiative
         +charge()
+        +pursue()
     }
 ```
