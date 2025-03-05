@@ -1,3 +1,0 @@
-# Main Quest
-
-# Sub Quest
