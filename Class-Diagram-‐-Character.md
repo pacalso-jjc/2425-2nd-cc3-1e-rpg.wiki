@@ -12,17 +12,5 @@ classDiagram
     Character : +String gender
     Character : +isMammal()
     Character : +mate()
-    class Duck{
-        +String beakColor
-        +swim()
-        +quack()
-    }
-    class Fish{
-        -int sizeInFeet
-        -canEat()
-    }
-    class Zebra{
-        +bool is_wild
-        +run()
-    }
+    
 ```
