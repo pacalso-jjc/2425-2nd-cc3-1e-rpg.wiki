@@ -4,7 +4,7 @@
 
 ## Sample NPC
 
-### **1. Sir Robert of Kent (Loyal Knight)**
+### **Sir Robert of Kent (Loyal Knight)**
 - **Role:** Player’s second-in-command  
 - **Personality:** Brave, honorable, but sometimes too rigid in his loyalty to the Crusader cause  
 - **Motivation:** To prove his worth to King Richard and return home as a hero  
