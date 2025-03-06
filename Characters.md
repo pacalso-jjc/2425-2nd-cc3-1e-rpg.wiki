@@ -22,4 +22,13 @@
 - **Backstory:**
   - Born into a poor family in the slums outside the capital then being adopted by the Archduke and his family, Princess Diane has seen every corner of Yrmania and heavily sympathizes with the poor that reside there. She has seen the violence and hardship that they go through on an almost daily basis and as a noble and heir to the throne does whatever it takes to alleviate their burdens; this is in stark contrast to her now noble family who live lavish lives within the thick walls of the capital. 
 
+### **Prophet Ahmed (Head of the Legion)**
+- **Role:** Faction vendor and advisor or final boss
+- **Personality:** Is a valiant and charismatic warrior that tells tales of the perfect faith from the far east
+- **Motivation:** To increase his faith's reach by capturing territories, namely the capital and therefore the entire state of Yrmania
+- **Quest Hook:**  
+  - "For What Its Worth" - During the first quest of the game where the town the player was currently visiting was raided, the player can choose to aid the Legion of Ahmed in capturing the small town
+- **Backstory:**
+  - Born into a poor family in the slums outside the capital then being adopted by the Archduke and his family, Princess Diane has seen every corner of Yrmania and heavily sympathizes with the poor that reside there. She has seen the violence and hardship that they go through on an almost daily basis and as a noble and heir to the throne does whatever it takes to alleviate their burdens; this is in stark contrast to her now noble family who live lavish lives within the thick walls of the capital. 
+
 # Other character
