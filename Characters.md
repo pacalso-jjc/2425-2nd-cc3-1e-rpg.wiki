@@ -46,7 +46,7 @@
 ## Minor Faction NPCs
 
 ### **Senior Knight Hans Gunther Reinhardt (Head Knight of the Upper City)**
-- **Role:** Leader of the order of paladins that are stationed at the Upper City
+- **Role:** Leader of the order of knights that are stationed at the Upper City
 - **Allegiance:** Neutral
 - **Personality:** A true-to-form knight, calm, collected, chivalric, and loyal to those he is oathbound to protect
 - **Motivation:** To make sure that the nobles of the Upper City are protected from any threat, be it from the Thomasians or the encroaching Legion of Ahmed 
