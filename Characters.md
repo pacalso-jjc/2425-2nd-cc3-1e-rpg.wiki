@@ -43,4 +43,15 @@
 - **Backstory:**
   - Despite being respected by the capital and most of Yrmania as the pseudo-head of the army, Jeera is actually from the Hammerfell, where the rights of women were reduced to that of mere pets or possessions. Jeera narrowly escaped this cruel prospect and fled first to Kent and then finally to Yrmania where she enlisted in the state's local military. She proved a great soldier, but after she was gravely injured during a previous assault on the capital, she became an equally great and wise quartermaster.
 
+## Minor Faction NPCs
+
+### **Senior Knight Hans Gunther Reinhardt (Head Knight of the Upper City)**
+- **Role:** Leader of the order of paladins that are stationed at the Upper City
+- **Allegiance:** Neutral
+- **Personality:** A true-to-form knight, calm, collected, chivalric, and loyal to those he is oathbound to protect
+- **Motivation:** To make sure that the nobles of the Upper City are protected from any threat, be it from the Thomasians or the encroaching Legion of Ahmed 
+- **Quest Hook:**  
+  - "Cold, Cold, Heart" - Upon reaching the Upper City, the player will witness peasants and commoners being refused entry to this well-fortified section of the capital. They will then have to complete certain objectives concerning Hans and his knights before being able to enter the Upper City.
+- **Backstory:**
+  - Born into nobility, training for the military at an early age, and being knighted at the age of 19, Hans was just as knight as all of his other peers during his short time serving in the military in the outskirts of the capital. However, the decades have not been kind to him at all, as he has seen and endured all that conflict has to offer. Now at the age of 56, Hans still chooses to serve and protect those in the Upper City, bearing both the glories and scars of war.
 # Other character
