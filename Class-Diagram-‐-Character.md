@@ -4,10 +4,10 @@ title: Class Diagram of Characters
 ---
 classDiagram
     note "Characters from NPC to Player"
-    Character <|-- NPC
-    Character <|-- Player
-    Character <|-- Other Characters
-    Character o-- Inventory
+    Character --|> NPC
+    Character --|> Player
+    Character --|> Other Characters
+    Inventory o-- Character
     Character : -String name
     Character : -String sex
     Character : -String allegiance
