@@ -20,7 +20,7 @@
 - **Quest Hook:**  
   - "In My Time of Need" - A guardian of Diane will approach and make contact with the player as soon as they enter the capital and they have met the two other factions.
 - **Backstory:**
-  - Born into a poor family in the slums outside the capital then being adopted by the Archduke and his family, Princess Diane has seen every corner of Yrmania and heavily sympathizes with the poor that reside there. She has seen the violence and hardship that they go through on an almost daily basis and as a noble and heir to the throne does whatever it takes to alleviate their burdens; this is in stark contrast to her now noble family who live lavish lives within the thick walls of the capital. 
+  - Born into a poor family in the slums outside the capital then being adopted by the Archduke and his family, Princess Diane has seen every corner of Yrmania and heavily sympathizes with the poor that reside outside the capital walls. She has seen the violence and hardship that they go through on an almost daily basis and as a noble and heir to the throne does whatever it takes to alleviate their burdens; this is in stark contrast to her now noble family who live lavish lives within the thick walls of the capital. 
 
 ### **Prophet Ahmed (Head of the Legion)**
 - **Role:** Faction vendor and advisor or final boss
@@ -29,6 +29,6 @@
 - **Quest Hook:**  
   - "For What Its Worth" - During the first quest of the game where the town the player was currently visiting was raided, the player can choose to aid the Legion of Ahmed in capturing the small town
 - **Backstory:**
-  - Born into a poor family in the slums outside the capital then being adopted by the Archduke and his family, Princess Diane has seen every corner of Yrmania and heavily sympathizes with the poor that reside there. She has seen the violence and hardship that they go through on an almost daily basis and as a noble and heir to the throne does whatever it takes to alleviate their burdens; this is in stark contrast to her now noble family who live lavish lives within the thick walls of the capital. 
+  - Known as a skilled and famous warrior hailing from the faraway land known as the Hammerfell, Ahmed struggled to find his life's true purpose during his youth. He first began service as a soldier in the Rajj's army in Hammerfell but eventually left his company to pursue enlightenment and become a monk. After a time, his enlightenment came which formed the basis for the faith of the Legion of Ahmed, and thus it was only a matter of time before this small nomadic army became a strong militaristic dictatorship under the rule of its prophet.
 
 # Other character
