@@ -31,4 +31,16 @@
 - **Backstory:**
   - Known as a skilled and famous warrior hailing from the faraway land known as the Hammerfell, Ahmed struggled to find his life's true purpose during his youth. He first began service as a soldier in the Rajj's army in Hammerfell but eventually left his company to pursue enlightenment and become a monk. After a time, his enlightenment came which formed the basis for the faith of the Legion of Ahmed, and thus it was only a matter of time before this small nomadic army became a strong militaristic dictatorship under the rule of its prophet.
 
+## Areal NPCs
+
+### **Quartermaster A'jak'nir Jeera (State Army Quartermaster)**
+- **Role:** Quartermaster and manager of the State's main fort where most of its army is stationed
+- **Allegiance:** Neutral
+- **Personality:** Is a disciplined but troublesome and cautious quartermaster who is anxious about the outcome of the conflict between the two opposing religious factions
+- **Motivation:** To make sure that the army is in pristine condition and is primed to respond to any outcome or resolution to the war between Ahmed's Legion and the Thomasians.
+- **Quest Hook:**  
+  - "Symbiosis:Thomasia/The Legion/Diane" - Depending on the player's current allegiance, their respective faction vendor may send them to this fort to secure the support of the massive army stationed there. Stalker Svignee will request the player to assassinate Jeera and replace her with a Thomasian sympathizer, Ahmed will stage a siege, and Diane will ask the player to request her aid diplomatically.
+- **Backstory:**
+  - Despite being respected by the capital and most of Yrmania as the pseudo-head of the army, Jeera is actually from the Hammerfell, where the rights of women were reduced to mere pets or possessions. Jeera narrowly escaped this cruel prospect and fled first to Kent and then finally to Yrmania where she enlisted to the state's local military. She proved a great soldier, but after she was gravely injured during a previous assault on the capital, she became an equally great and wise quartermaster.
+
 # Other character
