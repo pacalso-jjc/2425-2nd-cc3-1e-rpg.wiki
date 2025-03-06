@@ -56,13 +56,13 @@
   - Born into nobility, training for the military at an early age, and being knighted at the age of 19, Hans was just as knight as all of his other peers during his short time serving in the military in the outskirts of the capital. However, the decades have not been kind to him at all, as he has seen and endured all that conflict has to offer. Now at the age of 56, Hans still chooses to serve and protect those in the Upper City, bearing both the glories and scars of war.
 
 ### **Lady Orin (Scion of Bhaal)**
-- **Role:** Leader of the order of knights that are stationed at the Upper City
-- **Allegiance:** Neutral
-- **Personality:** A true-to-form knight, calm, collected, chivalric, and loyal to those he is oathbound to protect
-- **Motivation:** To make sure that the nobles of the Upper City are protected from any threat, be it from the Thomasians or the encroaching Legion of Ahmed 
+- **Role:** Leader of the Cult of Bhaal that operates in secret within the capital
+- **Allegiance:** Cult of Bhaal
+- **Personality:** Appearing to be insane, Orin is in actuality extremely intelligent and cunning. She knows how to get what she wants when she wants it and is as dangerous in conversation as she is in battle
+- **Motivation:** Appease her "father", Bhaal
 - **Quest Hook:**  
-  - "Cold, Cold, Heart" - Upon reaching the Upper City, the player will witness peasants and commoners being refused entry to this well-fortified section of the capital. They will then have to complete certain objectives concerning Hans and his knights before being able to enter the Upper City.
+  - "A Father's Love" - When the player enters the slums outside the capital after meeting the three major factions, they will start to receive bloodstained letters from an unknown source. Finding this unknown source will start this entire questline involving Orin.
 - **Backstory:**
-  - When Thomasia entered the walls of the capital 
+  - When Thomasia entered the walls of the capital and its followers preached their words of faith, their missives, and their wisdoms, not all within the city accepted them with open arms. One of many religions that opposed the Thomasian faith is the Cult of Bhaal, a secretive society fanatically devoted to serving Bhaal, a pagan "God of Murder". Orin was a child of such, but upon being conceived at the altar by the previous leader of the cult, it is said that she spoke a prophecy so frightful and horrid that the other members were compelled to think that she was the true child of Bhaal himself.
 
 # Other character
