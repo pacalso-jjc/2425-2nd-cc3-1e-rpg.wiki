@@ -18,9 +18,8 @@
 - **Personality:** Proves kind with the best interests of the state and its people in mind but also utilitarian and somewhat cruel
 - **Motivation:** To drive out the two factions of Ahmed and Thomasia pushing Yrmania to become an independent state
 - **Quest Hook:**  
-  - "Darkness Befalls the Land" - Stalker Svignee makes contact when the player first enters the state of Yrmania and makes a small name for themselves.
+  - "In My Time of Need" - A guardian of Diane will approach and make contact with the player as soon as they enter the capital and they have met the two other factions.
 - **Backstory:**
-  - Stalker Svignee oversees the operations and presence of the Thomasian faith in the region. Before he was indoctrinated into the faith and assumed the role that he plays now, he used to be a criminal that terrorized the streets of the neighboring state of Kent. Not much else is known nor are many records kept of Svignee's past, but it is said that his violent urges and homicidal tendencies still shine through while carrying out his numerous ploys and missions in service of the faith.
-
+  - Born into a poor family in the slums outside the capital then being adopted by the Archduke and his family, Princess Diane has seen every corner of Yrmania and heavily sympathizes with the poor that reside there. She has seen the violence and hardship that they go through on an almost daily basis and as a noble and heir to the throne does whatever it takes to alleviate their burdens; this is in stark contrast to her now noble family who live lavish lives within the thick walls of the capital. 
 
 # Other character
