@@ -41,6 +41,6 @@
 - **Quest Hook:**  
   - "Symbiosis:Thomasia/The Legion/Diane" - Depending on the player's current allegiance, their respective faction vendor may send them to this fort to secure the support of the massive army stationed there. Stalker Svignee will request the player to assassinate Jeera and replace her with a Thomasian sympathizer, Ahmed will stage a siege, and Diane will ask the player to request her aid diplomatically.
 - **Backstory:**
-  - Despite being respected by the capital and most of Yrmania as the pseudo-head of the army, Jeera is actually from the Hammerfell, where the rights of women were reduced to mere pets or possessions. Jeera narrowly escaped this cruel prospect and fled first to Kent and then finally to Yrmania where she enlisted to the state's local military. She proved a great soldier, but after she was gravely injured during a previous assault on the capital, she became an equally great and wise quartermaster.
+  - Despite being respected by the capital and most of Yrmania as the pseudo-head of the army, Jeera is actually from the Hammerfell, where the rights of women were reduced to that of mere pets or possessions. Jeera narrowly escaped this cruel prospect and fled first to Kent and then finally to Yrmania where she enlisted in the state's local military. She proved a great soldier, but after she was gravely injured during a previous assault on the capital, she became an equally great and wise quartermaster.
 
 # Other character
