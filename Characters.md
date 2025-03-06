@@ -20,7 +20,7 @@
 - **Quest Hook:**  
   - "In My Time of Need" - A guardian of Diane will approach and make contact with the player as soon as they enter the capital and they have met the two other factions.
 - **Backstory:**
-  - Born into a poor family in the slums outside the capital then being adopted by the Archduke and his family, Princess Diane has seen every corner of Yrmania and heavily sympathizes with the poor that reside outside the capital walls. She has seen the violence and hardship that they go through on an almost daily basis and as a noble and heir to the throne does whatever it takes to alleviate their burdens; this is in stark contrast to her now noble family who live lavish lives within the thick walls of the capital. 
+  - Born into a poor family in the slums outside the capital then being adopted by the Archduke and his family, Princess Diane has seen every corner of Yrmania and heavily sympathizes with the poor that reside outside the capital walls. She has seen the violence and hardship that they go through on an almost daily basis and as a noble and heir to the throne does whatever it takes to alleviate their burdens; this is in stark contrast to her now noble family who live lavish lives within the thick walls of the Upper City. 
 
 ### **Prophet Ahmed (Head of the Legion)**
 - **Role:** Faction vendor and advisor or final boss
@@ -54,4 +54,15 @@
   - "Cold, Cold, Heart" - Upon reaching the Upper City, the player will witness peasants and commoners being refused entry to this well-fortified section of the capital. They will then have to complete certain objectives concerning Hans and his knights before being able to enter the Upper City.
 - **Backstory:**
   - Born into nobility, training for the military at an early age, and being knighted at the age of 19, Hans was just as knight as all of his other peers during his short time serving in the military in the outskirts of the capital. However, the decades have not been kind to him at all, as he has seen and endured all that conflict has to offer. Now at the age of 56, Hans still chooses to serve and protect those in the Upper City, bearing both the glories and scars of war.
+
+### **Lady Orin (Scion of Bhaal)**
+- **Role:** Leader of the order of knights that are stationed at the Upper City
+- **Allegiance:** Neutral
+- **Personality:** A true-to-form knight, calm, collected, chivalric, and loyal to those he is oathbound to protect
+- **Motivation:** To make sure that the nobles of the Upper City are protected from any threat, be it from the Thomasians or the encroaching Legion of Ahmed 
+- **Quest Hook:**  
+  - "Cold, Cold, Heart" - Upon reaching the Upper City, the player will witness peasants and commoners being refused entry to this well-fortified section of the capital. They will then have to complete certain objectives concerning Hans and his knights before being able to enter the Upper City.
+- **Backstory:**
+  - When Thomasia entered the walls of the capital 
+
 # Other character
