@@ -1,13 +1,8 @@
 ```mermaid
 ---
-title: Class Diagram of Characters
+title: Class Diagram of Character
 ---
 classDiagram
-    note "Characters from NPC to Player"
-    Character <|-- NPC
-    Character <|-- Player
-    Character <|-- Other Characters
-    Character o-- Inventory
     Character : -String name
     Character : -String sex
     Character : -String allegiance
