@@ -1,90 +1,137 @@
 ---
-title: Game World
+title: Open-World Fantasy Game Class Diagram (Genshin-Like)
 ---
 
 classDiagram
+    World <|-- Capital : extends                     
+    World <|-- City : extends                        
+    World <|-- Village : extends                     
+    World <|-- Region : extends                       
 
-    World <|-- Valley : extends                     
-    World <|-- Mountain : extends                  
-    World <|-- Field : extends                     
 
-    World -- Terrain : contains                    
-    Valley o-- River : may have                    
-    Mountain o-- Cave : may have                   
+    Region o-- Forest : contains                     
+    Region o-- Ruin : contains                       
+    Region o-- Shrine : contains                     
+    Capital *-- Fort : protects                      
+    Village -- Forest : borders                      
 
     class World {
-        +String name
-        +int size
-        +int width
-        +int length
-        +List<Terrain> terrains
+        -String name
+        -int width
+        -int length
+        -String description
+        -String environment
         
-        +void addTerrain(Terrain terrain)
         +void describeWorld()
         +int calculateArea()
+        +void changeWeather(String newWeather)
+        +void updateDescription(String newDesc)
     }
 
-    class Terrain {
-        +String type
-        +String description
-        +int width
-        +int length
+    class Region {
+        -String regionName
+        -String elementType
+        -String musicTheme
+        -int monsterLevelRange
         
-        +void describeTerrain()
+        +void describeRegion()
+        +void setElement(String element)
+        +void spawnMonsters()
+        +void playMusic()
+    }
+
+    class Capital {
+        -String capitalName
+        -int population
+        -String rulerName
+        -boolean hasCastle
+        -int goldReserve
+        -int defenseLevel
+        
+        +void describeCapital()
+        +int calculatePopulationDensity()
+        +void fortifyCity()
+        +void collectTaxes()
+        +void holdFestival()
+    }
+
+    class City {
+        -String cityName
+        -int population
+        -int guardCount
+        -int marketplaceCount
+        -boolean hasWalls
+        
+        +void describeCity()
+        +int calculatePopulationDensity()
+        +void patrolCity()
+        +void hostTradeFair()
+        +void repairWalls()
+    }
+
+    class Village {
+        -String villageName
+        -int population
+        -boolean hasBlacksmith
+        -boolean hasInn
+        -int farmlandSize
+        
+        +void describeVillage()
         +int calculateArea()
+        +void hostMarketDay()
+        +void upgradeBlacksmith()
+        +void harvestCrops()
     }
 
-    class Valley {
-        +boolean hasRiver
-        +String valleyName
-        +int depth
-        +int width
-        +int length
+    class Forest {
+        -String forestName
+        -int treeCount
+        -boolean hasMonsters
+        -String dominantCreature
+        -int dangerLevel
         
-        +void getRiverInfo()
-        +String describeValley()
-        +int calculateArea()
+        +void describeForest()
+        +int calculateTreeDensity()
+        +void spawnCreatures()
+        +void clearPathway()
+        +void setTrap()
     }
 
-    class Mountain {
-        +boolean hasCave
-        +String mountainName
-        +int height
-        +int width
-        +int length
+    class Fort {
+        -String fortName
+        -int soldierCount
+        -int wallStrength
+        -int weaponStockpile
+        -boolean hasMoat
         
-        +void getCaveInfo()
-        +String describeMountain()
-        +int calculateVolume()
+        +void describeFort()
+        +int calculateDefenseStrength()
+        +void repairWalls()
+        +void trainSoldiers()
+        +void launchCatapult()
     }
 
-    class Field {
-        +String fieldName
-        +String vegetationType
-        +int width
-        +int length
+    class Shrine {
+        -String shrineName
+        -String deity
+        -String blessing
+        -boolean isSealed
         
-        +String getVegetationInfo()
-        +void describeField()
-        +int calculateArea()
+        +void describeShrine()
+        +void unlockShrine()
+        +void activateBlessing()
+        +void sealShrine()
     }
 
-    class River {
-        +String riverName
-        +int length
-        +int flowRate
-        +int width
+    class Ruin {
+        -String ruinName
+        -int treasureCount
+        -boolean hasBoss
+        -String puzzleType
+        -int trapCount
         
-        +int getFlowRate()
-        +void describeRiver()
-    }
-
-    class Cave {
-        +String caveName
-        +int depth
-        +int width
-        +int length
-        
-        +void getCaveDetails()
-        +int calculateVolume()
+        +void exploreRuin()
+        +void solvePuzzle()
+        +void fightBoss()
+        +void collectTreasure()
     }
