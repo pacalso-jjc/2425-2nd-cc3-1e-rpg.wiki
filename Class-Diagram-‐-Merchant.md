@@ -1,4 +1,3 @@
-
 classDiagram
     note "From Duck till Zebra"
     Animal <|-- Duck
