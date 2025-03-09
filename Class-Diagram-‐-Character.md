@@ -1,6 +1,6 @@
 ```mermaid
 ---
-title: Class Diagram of Character
+title: Character
 ---
 classDiagram
     Character : -String name
@@ -21,6 +21,8 @@ classDiagram
     Character : +dealDamage(character,amount)
     Character : +takeDamage(amount)
     Character : +isAlive()
+    Character : +move()
+    Character : +speak()
 
     
 ```
