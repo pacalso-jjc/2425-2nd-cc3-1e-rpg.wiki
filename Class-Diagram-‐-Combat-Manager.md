@@ -1,2 +1,60 @@
 
-![CC3 Combat Manager-2025-03-10-064737](https://github.com/user-attachments/assets/1d2bc4dc-14d2-430c-aa7d-9ae9c8d27776)
+Combat Manager
+
+```mermaid
+classDiagram
+    class CombatManager {
+        +executeAction(action: CombatAction)
+    }
+
+    class CombatAction {
+        +execute()
+    }
+
+    class AttackAction {
+        +execute()
+    }
+
+    class NormalAttack {
+        +execute()
+    }
+
+    class HeavyAttack {
+        +execute()
+    }
+
+    class SkillAttack {
+        +execute()
+    }
+
+    class ConsumableAction {
+        +execute()
+    }
+
+    class HealthPotion {
+        +execute()
+    }
+
+    class StaminaPotion {
+        +execute()
+    }
+
+    class DefendAction {
+        +execute()
+    }
+
+    class RetreatAction {
+        +execute()
+    }
+
+    CombatManager --> CombatAction : executes
+    CombatAction <|-- AttackAction : inherits
+    CombatAction <|-- ConsumableAction : inherits
+    CombatAction <|-- DefendAction : inherits
+    CombatAction <|-- RetreatAction : inherits
+    AttackAction <|-- NormalAttack : inherits
+    AttackAction <|-- HeavyAttack : inherits
+    AttackAction <|-- SkillAttack : inherits
+    ConsumableAction <|-- HealthPotion : inherits
+    ConsumableAction <|-- StaminaPotion : inherits
+```
