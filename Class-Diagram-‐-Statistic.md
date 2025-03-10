@@ -1,7 +1,4 @@
-'''mermaid'''
-----
-title: Statistic
-----
+```mermaid
 classDiagram
     class Statistic {
         - int health
