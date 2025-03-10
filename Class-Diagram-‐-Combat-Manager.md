@@ -4,15 +4,19 @@ Combat Manager
 ```mermaid
 classDiagram
     class CombatManager {
-        +executeAction(action: CombatAction)
+        +executeAction(action: Actions)
+        +handleDeath()
+        -isAlive: boolean
+        -canRetry: boolean
     }
 
-    class CombatAction {
+    class Actions {
         +execute()
     }
 
-    class AttackAction {
+    class Attack {
         +execute()
+        -hasEnoughStamina: boolean
     }
 
     class NormalAttack {
@@ -27,34 +31,37 @@ classDiagram
         +execute()
     }
 
-    class ConsumableAction {
+    class Consume {
         +execute()
+        -hasPotions: boolean
     }
 
     class HealthPotion {
         +execute()
+        -isFullHealth: boolean
     }
 
     class StaminaPotion {
         +execute()
+        -isFullStamina: boolean
     }
 
-    class DefendAction {
+    class Defend {
         +execute()
     }
 
-    class RetreatAction {
+    class Retreat {
         +execute()
     }
 
-    CombatManager --> CombatAction
-    CombatAction --> AttackAction
-    CombatAction --> ConsumableAction
-    CombatAction --> DefendAction
-    CombatAction --> RetreatAction
-    AttackAction --> NormalAttack
-    AttackAction --> HeavyAttack
-    AttackAction --> SkillAttack
-    ConsumableAction --> HealthPotion
-    ConsumableAction --> StaminaPotion
+    CombatManager --> Actions
+    Actions --> Attack
+    Actions --> Consume
+    Actions --> Defend
+    Actions --> Retreat
+    Attack --> NormalAttack
+    Attack --> HeavyAttack
+    Attack --> SkillAttack
+    Consume --> HealthPotion
+    Consume --> StaminaPotion
 ```
