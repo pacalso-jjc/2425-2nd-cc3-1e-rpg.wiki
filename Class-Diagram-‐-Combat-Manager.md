@@ -16,14 +16,19 @@ classDiagram
 
     class Attack {
         +execute()
+        +applyAttack()
         -hasEnoughStamina: boolean
+        -attackOutcome: String
+        -isCritical: boolean
     }
 
     class NormalAttack {
+        +processCriticalHit()
         +execute()
     }
 
     class HeavyAttack {
+        +processCriticalHit()
         +execute()
     }
 
@@ -33,6 +38,7 @@ classDiagram
 
     class Consume {
         +execute()
+        +applyEffect()
         -hasPotions: boolean
     }
 
@@ -48,6 +54,11 @@ classDiagram
 
     class Defend {
         +execute()
+        +processDefense()
+        +processSkillDefense()
+        -reducedDamageFromSkill: boolean
+        -isSuccessful: boolean
+        -takesDamage: boolean
     }
 
     class Retreat {
