@@ -47,14 +47,14 @@ classDiagram
         +execute()
     }
 
-    CombatManager --> CombatAction : executes
-    CombatAction <|-- AttackAction : inherits
-    CombatAction <|-- ConsumableAction : inherits
-    CombatAction <|-- DefendAction : inherits
-    CombatAction <|-- RetreatAction : inherits
-    AttackAction <|-- NormalAttack : inherits
-    AttackAction <|-- HeavyAttack : inherits
-    AttackAction <|-- SkillAttack : inherits
-    ConsumableAction <|-- HealthPotion : inherits
-    ConsumableAction <|-- StaminaPotion : inherits
+    CombatManager --> CombatAction
+    CombatAction --> AttackAction
+    CombatAction --> ConsumableAction
+    CombatAction --> DefendAction
+    CombatAction --> RetreatAction
+    AttackAction --> NormalAttack
+    AttackAction --> HeavyAttack
+    AttackAction --> SkillAttack
+    ConsumableAction --> HealthPotion
+    ConsumableAction --> StaminaPotion
 ```
