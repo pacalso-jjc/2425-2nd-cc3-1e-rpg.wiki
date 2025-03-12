@@ -9,8 +9,8 @@ classDiagram
     Consumables <|-- DrinkingItems
     Consumables : +String name
     Consumables : +int quantity
-    Consumables : +isMammal()
-    Consumables : +mate()
+    Consumables : +consume()
+    Consumables : +viewDetails
 
     class FoodItems {
     
