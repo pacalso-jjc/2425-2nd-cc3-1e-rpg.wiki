@@ -10,7 +10,7 @@ classDiagram
     Consumables : +String name
     Consumables : +int quantity
     Consumables : +consume()
-    Consumables : +viewDetails
+    Consumables : +viewDetails()
 
     class FoodItems {
     
