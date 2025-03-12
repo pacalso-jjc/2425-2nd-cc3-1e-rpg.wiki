@@ -5,7 +5,17 @@ title: Consumables
 classDiagram
     note "Associated with the Player Class"
     Player <-- Consumables
-    Consumables <|-- FoodItem
-   
+    Consumables <|-- FoodItems
     Consumables <|-- DrinkingItems
-   
+    Consumables : +String name
+    Consumables : +int quantity
+    Consumables : +isMammal()
+    Consumables : +mate()
+
+    class FoodItems {
+    
+    }
+
+    class DrinkingItems {
+
+    }
