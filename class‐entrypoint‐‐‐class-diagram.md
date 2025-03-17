@@ -1,20 +1,22 @@
-+---------------------+
-|       Game          |     <<Main Entry Point>>
-+---------------------+          
-| - gameState: String |          +---------------------+
-| - players: Player[] |<>--------|      Player         |  
-+---------------------+          +---------------------+
-| + main(args: String[]): void   | | - name: String     |
-| + start(): void                | | - score: int       |
-+---------------------+          | + play(): void      |
-                                 +---------------------+
+```mermaid
+---
+title: Entry Point
+---
+classDiagram
+    class Entry Point {
+        - name: String
+        - score: int 
+        - size: int
+        - cells: Cell[][]
+        - gameState: String
+        - players: Pleyer[]
 
-                                 +---------------------+
-                                 |      Board          |
-                                 +---------------------+
-                                 | - size: int         |
-                                 | - cells: Cell[][]   |
-                                 +---------------------+
-                                 | + initialize(): void|
-                                 | + draw(): void      |
-                                 +---------------------+
+        + play(): void
+        + initialize(): void
+        + draw(): void
+        + main(args: String[]: void
+        + start():void
+
+}
+
+```
